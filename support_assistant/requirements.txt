@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+sentence-transformers
+chromadb
+langgraph
+
+# only needed if you turn on the optional MOCK_LLM=0 extension
+groq
