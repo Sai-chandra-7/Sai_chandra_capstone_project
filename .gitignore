@@ -1,0 +1,17 @@
+# data_pipeline
+data_pipeline/books.db
+data_pipeline/query_results.txt
+data_pipeline/data/*.csv
+
+# analytics
+analytics/.ipynb_checkpoints/
+
+# support_assistant
+support_assistant/chroma_store/
+support_assistant/.env
+
+# general
+__pycache__/
+*.pyc
+.venv/
+venv/
