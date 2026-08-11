@@ -1,4 +1,4 @@
-# Zepto Analyst-to-GenAI Project
+# Sai Chandra Capstone Project
 
 Single repository, three modules, each in its own top-level folder:
 
